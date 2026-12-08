@@ -1,4 +1,4 @@
-<p align="center"><a href="https://aforward.github.io"><img src="banner.svg" width="100%" alt="A tangled scribble that unwinds into one straight line. andrew: complex is easy, simple is the hard part."></a></p>
+<p align="center"><a href="https://aforward.github.io"><img src="banner.svg" width="100%" alt="A tangled scribble that unwinds into one straight line. andrew: complex is easy, simple is hard, but worthwhile."></a></p>
 
 Software engineer in Ottawa who works on a bunch of things. PhD, P.Eng.
 
