@@ -12,15 +12,9 @@ I do what needs to be done, when it needs to be done. Complexity is easy to buil
 
 Before CrossFit: CENX (now Ericsson), Library and Archives Canada, and Deloitte.
 
-**A few repos people use**
+**Open source, sort of**
 
-| | |
-|---|---|
-| [version_tasks](https://github.com/aforward/version_tasks) | Mix tasks to bump your Elixir project's version |
-| [webl](https://github.com/aforward/webl) | A simple web crawler API in Go |
-| [safetybox](https://github.com/aforward/safetybox) | Security helper functions for Elixir |
-| [ar2ecto](https://github.com/aforward/ar2ecto) | Turn Active Record migrations into Ecto migrations |
-| [doex](https://github.com/aforward/doex) | A DigitalOcean API v2 client for Elixir (yes, another one) |
+I don't open source much, and when I do, it's usually a tiny experiment. Sure, you can look at [version_tasks](https://github.com/aforward/version_tasks), [webl](https://github.com/aforward/webl), [safetybox](https://github.com/aforward/safetybox) and friends, but they're not reflective of what I can do.
 
 **Toolbox:** PHP, Elixir (since v0.3), Phoenix/LiveView, Java, Ruby, some Python, some Go · MySQL, Postgres, SQLite, Redis, dbt, Snowflake · AWS, DigitalOcean, Fly.io, Docker, Chef · Git (enough to give talks on it)
 
