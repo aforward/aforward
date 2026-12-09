@@ -14,7 +14,7 @@ Before CrossFit: CENX (now Ericsson), Library and Archives Canada, and Deloitte.
 
 **Open source, sort of**
 
-I don't open source much, and when I do, it's usually a tiny experiment. Sure, you can look at [version_tasks](https://github.com/aforward/version_tasks), [webl](https://github.com/aforward/webl), [safetybox](https://github.com/aforward/safetybox) and friends, but they're not reflective of what I can do.
+I don't open source much, and when I do, it's usually a tiny experiment. Sure, you can look at [version_tasks](https://github.com/aforward/version_tasks), [webl](https://github.com/aforward/webl), [doex](https://github.com/aforward/doex) and friends, but they're not reflective of what I can do.
 
 **Toolbox:** PHP, Elixir (since v0.3), Phoenix/LiveView, Java, Ruby, some Python, some Go · MySQL, Postgres, SQLite, Redis, dbt, Snowflake · AWS, DigitalOcean, Fly.io, Docker, Chef · Git (enough to give talks on it)
 
