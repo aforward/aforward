@@ -18,7 +18,20 @@ I don't open source much, and when I do, it's usually a tiny experiment. Sure, y
 
 **Toolbox:** PHP, Elixir (since v0.3), Phoenix/LiveView, Java, Ruby, some Python, some Go · MySQL, Postgres, SQLite, Redis, dbt, Snowflake · AWS, DigitalOcean, Fly.io, Docker, Chef · Git (enough to give talks on it)
 
-**Talks** on Git, Elixir and Phoenix LiveView at Empex (2019, 2023), WebCamp Zagreb (2019), ElixirConf (2017) and OpenCamps (2017).
+**Talks**
+
+<!-- talks:start -->
+- **Recommending Elixir To Build a Recommendation Engine?**, EMPEX NY 2023 · [blog](https://anunknown.dev/articles/empex-2023-machine-learning) · [code](https://github.com/aforward-oss/empex_recommend)
+- **Offering each student an individualized exam**, UOttawa Awards 2020
+- **git rebase -i HEAD~25**, Web Camp Zagreb 2019 · [video](https://www.youtube.com/watch?v=V53cpDt2dr0) · [blog](https://anunknown.dev/articles/git-rebase-webcampzg)
+- **LiveView - Rich Client Side Experience Delivered from the Server**, EMPEX NY 2019 · [video](https://www.youtube.com/watch?v=KvvkWiECvjY) · [blog](https://anunknown.dev/articles/empex-2019-liveview) · [code](https://github.com/empex2019liveview)
+- **The Forever Developer**, U Waterloo CS446 2018
+- **Using (Controlled) Live Coding To Interactively Teach Programming Language Concepts**, CSER 2017
+- **Power of Zero**, ElixirConf USA 2017 · [video](https://www.youtube.com/watch?v=4LIXBW58yIk) · [slideshare](https://www.slideshare.net/aaforward/power-of-zero-79570500)
+- **Oh, the API Clients You'll Build (in Elixir)**, Open Camps NY 2017 · [blog](https://anunknown.dev/articles/oh-the-apis-opencamps-2017) · [conference](https://opencamps.org)
+- **Elixir's Greatest Hits: A brief, but rich, anthology of some of Elixir's awesomeness**, Open Camps NY 2017 · [conference](https://opencamps.org)
+- **Elixir + Stripe**, Hamburg Elixir 2017 · [slideshare](https://www.slideshare.net/aaforward/accepting-payments-using-stripe-and-elixir)
+<!-- talks:end -->
 
 **Writing:** short, practical how-tos at [anunknown.dev](https://anunknown.dev).
 
